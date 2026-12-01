@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://usmaanmunawar.com/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://usmaanmunawar.com/sir_portfolio/ezgif-frame-300.jpg</image:loc>
+      <image:title>Usmaan Munawar — GoHighLevel Expert and Automation Architect</image:title>
+    </image:image>
+  </url>
+</urlset>
