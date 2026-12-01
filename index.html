@@ -184,15 +184,17 @@
 
     .brand-logo {
       font-family: var(--font-serif);
-      font-size: 26px;
+      font-size: clamp(16px, 1.35vw, 21px);
       font-weight: 800;
-      letter-spacing: 2px;
+      letter-spacing: 1.5px;
       color: #ffffff;
       text-decoration: none;
       line-height: 1;
       display: inline-flex;
       align-items: center;
-      gap: 10px;
+      gap: 6px;
+      white-space: nowrap;
+      flex-shrink: 0;
     }
 
     .brand-logo span {
@@ -1432,21 +1434,26 @@
 
     @media (max-width: 1280px) {
       header {
-        padding: 18px 28px;
+        padding: 18px 24px;
       }
 
-      .nav-links {
-        gap: 16px;
-      }
-
-      .nav-item {
-        font-size: 11px;
+      .brand-logo {
+        font-size: 15px;
         letter-spacing: 1px;
       }
 
+      .nav-links {
+        gap: 12px;
+      }
+
+      .nav-item {
+        font-size: 10.5px;
+        letter-spacing: 0.8px;
+      }
+
       .btn-talk {
-        padding: 9px 18px;
-        font-size: 11px;
+        padding: 9px 16px;
+        font-size: 10.5px;
       }
 
       .content-wrapper,
@@ -1458,6 +1465,11 @@
     @media (max-width: 1050px) {
       header {
         padding: 16px 24px;
+      }
+
+      .brand-logo {
+        font-size: 18px;
+        letter-spacing: 1.4px;
       }
 
       .mobile-toggle {
@@ -1675,7 +1687,8 @@
       }
 
       .brand-logo {
-        font-size: 20px;
+        font-size: 14.5px;
+        letter-spacing: 1px;
       }
 
       .cs-media-wrap {
@@ -1745,7 +1758,7 @@
 
   <!-- Header Navigation -->
   <header>
-    <a href="#hero" class="brand-logo">U<span>M</span></a>
+    <a href="#hero" class="brand-logo">USMAAN <span>MUNAWAR</span></a>
 
     <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
       <a href="#hero" class="nav-item">HOME</a>
